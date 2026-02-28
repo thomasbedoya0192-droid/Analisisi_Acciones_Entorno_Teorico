@@ -227,6 +227,6 @@ python nombre_del_archivo.py
 
 ---
 
-## 👨‍💻 Autor
+## 👨‍💻 Autor: Thomas Bedoya Rendon
 
 Proyecto desarrollado como prototipo académico para análisis estadístico básico del mercado de acciones utilizando Python.
